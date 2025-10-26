@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bridgelink Digital Literacy Center</title>
+  <style>
+    /* === Global Styles === */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #0056b3;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #003d80;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* === Hero Section === */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1350&q=80')
+        center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      z-index: 1;
+    }
+
+    .hero p {
+      z-index: 1;
+      font-size: 1.2rem;
+    }
+
+    /* === Sections === */
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0056b3;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    /* === Form Styles === */
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: 20px auto;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #0056b3;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #004494;
+    }
+
+    footer {
+      background-color: #003d80;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Bridgelink Digital Literacy Center</h1>
+    <p>Empowering Communities Through Digital Skills</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#programmes">Programmes</a>
+    <a href="#admission">Admission</a>
+    <a href="#enquiry">Enquiry</a>
+  </nav>
+
+  <!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Welcome to Bridgelink Digital Literacy Center</h1>
+    <p>Learn Computer & Smartphone Skills for a Better Future</p>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background-image: url('https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg'); /* Students in computer class */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    padding: 20px;
+  }
+
+  /* Overlay for text visibility */
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  /* ✅ Mobile / Android Optimization */
+  @media (max-width: 768px) {
+    .hero {
+      min-height: 60vh;
+      background-position: center;
+    }
+
+    .hero h1 {
+      font-size: 1.5rem;
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero {
+      min-height: 55vh;
+      padding: 15px;
+    }
+
+    .hero h1 {
+      font-size: 1.3rem;
+    }
+
+    .hero p {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+
+  <!-- About Us -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Bridgelink Digital Literacy Center is dedicated to promoting digital inclusion and empowering individuals in rural
+    and urban areas with practical computer and smartphone skills for education, business, and innovation.
+  </p>
+</section>
+
+<!-- Train With Us -->
+<section id="train-with-us">
+  <h2>Train With Us</h2>
+  <p>
+    Join us at <strong>Bridgelink Digital Literacy Center</strong> and become digitally empowered!
+    As a Community-Based Organization (CBO), we are committed to offering affordable and impactful training to everyone.
+    <br><br>
+    ✅ <strong>Pay only Ksh 500</strong> and receive your official <strong>Certificate of Completion</strong>.<br>
+    ✅ Enjoy a <strong>FREE full training package</strong> — no hidden charges!<br>
+    ✅ Get a <strong>recognized and verifiable online certificate</strong> you can use for jobs, business, or further studies.<br><br>
+    Learn computer skills, smartphone mastery, and digital tools that open real opportunities for education, career, and innovation.
+    <br><br>
+    <strong>Start your journey with us — Learn. Grow. Get Certified.</strong>
+  </p>
+</section>
+
+  <!-- Programmes -->
+  <section id="programmes">
+    <h2>Our Programmes</h2>
+    <p><strong>1. Digital Literacy</strong> – Learn essential computer skills including typing, MS Office, and internet use.</p>
+    <p><strong>2. Smartphone Skills</strong> – Learn how to use smartphones for communication, business, and online services.</p>
+  </section>
+
+  <head>
+    <title>Online Admission Form</title>
+    <style>
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        .popup-content {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 350px;
+            text-align: center;
+        }
+        input, button, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="admissionForm">
+        <h2>Online Admission Form</h2>
+
+        <!-- Full Name -->
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <select name="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <!-- Programme / Academic Programme -->
+        <label>Programme / Academic Programme:</label>
+        <select name="programme" required>
+            <option value="" disabled selected>Select Programme</option>
+            <option value="Digital Literacy Skills">Digital Literacy Skills</option>
+            <option value="Smartphone Literacy">Smartphone Literacy</option>
+        </select>
+
+        <!-- Phone -->
+        <label>Phone Number:</label>
+        <input type="text" name="phone" required>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <!-- Pay to Submit Button -->
+        <button type="button" onclick="openPopup()">Pay to Submit</button>
+    </form>
+
+    <!-- Payment Popup -->
+    <div class="popup" id="paymentPopup">
+        <div class="popup-content">
+            <h3>Payment Instructions</h3>
+            <p>
+                Go to <strong>Lipa na M-Pesa</strong> → <strong>Paybill</strong><br>
+                Business No: <strong>284284</strong><br>
+                Account No: <strong>Your Phone Number / ID</strong><br>
+                Enter Amount: <strong>200</strong><br>
+                Enter M-Pesa PIN and wait for confirmation.<br><br>
+                Paste M-Pesa confirmation code below:
+            </p>
+
+            <input type="text" id="mpesaCode" placeholder="Enter M-Pesa Code" required>
+
+            <button onclick="submitForm()">Submit</button>
+            <button onclick="closePopup()">Cancel</button>
+        </div>
+    </div>
+
+    <script>
+        function openPopup() {
+            document.getElementById('paymentPopup').style.display = 'flex';
+        }
+
+        function closePopup() {
+            document.getElementById('paymentPopup').style.display = 'none';
+        }
+
+        function submitForm() {
+            const mpesaCode = document.getElementById('mpesaCode').value;
+            if (!mpesaCode) {
+                alert("Please enter the M-Pesa confirmation code.");
+                return;
+            }
+
+            const form = document.getElementById('admissionForm');
+            const formData = new FormData(form);
+            formData.append('mpesaCode', mpesaCode);
+
+            fetch("https://script.google.com/macros/s/AKfycbwZVOkZlIiSaov5MVPsYHg3rH0cwQlg3fwZ_Yj7VJix07r5Ymng5ANXXT6Px43uO4xVBQ/exec", {
+                method: "POST",
+                body: formData
+            })
+            .then(response => response.text())
+            .then(data => {
+                alert("Successfully Submitted!");
+                closePopup();
+                form.reset();
+            })
+            .catch(error => {
+                alert("Error submitting form!");
+                console.error(error);
+            });
+        }
+    </script>
+
+</body>
+  <!-- Enquiry -->
+  <section id="enquiry">
+    <h2>Enquiry Form</h2>
+    <form action="https://formspree.io/f/mdkwrreg" method="POST">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Your name" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your enquiry..." required></textarea>
+
+      <button type="submit">Send Enquiry</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Bridgelink Digital Literacy Center. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
